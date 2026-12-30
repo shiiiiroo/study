@@ -1,0 +1,4 @@
+Check accounts with several failed logins in a row.
+Response time above 500 ms is a suspicious delay.
+
+Ask the user to change the password after a suspicious login.

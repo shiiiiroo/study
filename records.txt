@@ -1,0 +1,10 @@
+aigerim_k;web;success;120.5;WEB-101
+daniyar_s;mobile;failed;450.0;MOB-102
+aigerim_k;mobile;success;95.2;MOB-103
+timur_b;web;failed;810.75;WEB-104
+madina_r;web;success;140.0;WEB-105
+daniyar_s;web;success;210.4;WEB-106
+arman_t;mobile;failed;620.0;MOB-107
+timur_b;mobile;success;185.6;MOB-108
+madina_r;mobile;;330.8;MOB-109
+aigerim_k;web;success;112.0;WEB-110
